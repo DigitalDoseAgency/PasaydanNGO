@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-primary: #1F5D42;
+  --color-primary-hover: #14422e;
+  --color-primary-light: #eef5f1;
+  --color-secondary: #F47A20;
+  --color-secondary-hover: #d96614;
+  --color-secondary-light: #fef5ed;
+  --color-accent: #DDE7DD;
+  --color-bg-base: #F8F7F4;
+  --color-text-dark: #2D2D2D;
+  --color-text-muted: #5a5a5a;
+  
+  --font-sans: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+body {
+  background-color: var(--color-bg-base);
+  color: var(--color-text-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom styles for smooth scrolling and clean styling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar to match our premium aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c3d1c3;
+}
+
+/* Custom orbital wheel animations for Our Programs */
+@keyframes float-bubble-0 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(0.5deg); }
+}
+@keyframes float-bubble-1 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(-0.5deg); }
+}
+@keyframes float-bubble-2 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-7px) rotate(1deg); }
+}
+@keyframes float-bubble-3 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(-1deg); }
+}
+@keyframes float-bubble-4 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(0.4deg); }
+}
+@keyframes pulse-ring {
+  0% { transform: translate(-50%, -50%) scale(0.95); opacity: 0.15; }
+  50% { transform: translate(-50%, -50%) scale(1.15); opacity: 0.35; }
+  100% { transform: translate(-50%, -50%) scale(0.95); opacity: 0.15; }
+}
+
+.animate-float-bubble-0 {
+  animation: float-bubble-0 6s ease-in-out infinite;
+}
+.animate-float-bubble-1 {
+  animation: float-bubble-1 5s ease-in-out infinite;
+}
+.animate-float-bubble-2 {
+  animation: float-bubble-2 7s ease-in-out infinite;
+}
+.animate-float-bubble-3 {
+  animation: float-bubble-3 5.5s ease-in-out infinite;
+}
+.animate-float-bubble-4 {
+  animation: float-bubble-4 6.5s ease-in-out infinite;
+}
+.animate-pulse-ring {
+  animation: pulse-ring 4s ease-in-out infinite;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
